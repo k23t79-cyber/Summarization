@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- CRITICAL: Bundle Information -->
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    
+    <key>CFBundleDisplayName</key>
+    <string>UsersData</string>
+    
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+    
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    
+    <!-- Supported Device Orientations (iPhone) -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    
+    <!-- Supported Device Orientations (iPad) -->
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    
+    <!-- ⭐ Background Task Scheduler (BOTH IDENTIFIERS) -->
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array>
+        <string>com.ritam.UsersData.refresh</string>
+        <string>com.ritam.UsersData.upload</string>
+    </array>
+    
+    <!-- App Icon -->
+    <key>CFBundleIconName</key>
+    <string>AppIcon</string>
+    
+    <!-- Firebase Configuration -->
+    <key>FirebaseAppDelegateProxyEnabled</key>
+    <false/>
+    
+    <!-- Background Modes -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>location</string>
+        <string>processing</string>
+        <string>fetch</string>
+    </array>
+    
+    <!-- Location Permission Descriptions -->
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>We need your location to track usage patterns continuously for research purposes, even when the app is in the background.</string>
+    
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>We collect location data continuously for research to understand app usage patterns. Location tracking works in the background to provide complete research data.</string>
+    
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>We need location access to collect usage data while you use the app for research purposes.</string>
+    
+    <!-- Motion & Fitness Permission -->
+    <key>NSMotionUsageDescription</key>
+    <string>We collect motion and activity data for research purposes to understand app usage patterns.</string>
+    
+    <!-- Show blue bar when tracking location in background -->
+    <key>UIBackgroundLocationIndicator</key>
+    <true/>
+    
+    <!-- Supports indirect input events (for touch tracking) -->
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    
+    <!-- Launch Screen -->
+    <key>UILaunchScreen</key>
+    <dict/>
+    
+    <!-- Minimum iOS Version -->
+    <key>MinimumOSVersion</key>
+    <string>17.0</string>
+</dict>
+</plist>
